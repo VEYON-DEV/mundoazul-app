@@ -1,0 +1,20 @@
+{
+  "generator": "node scripts/brand-assets.mjs export",
+  "renderer": {
+    "source": "apps/mobile/src/features/brand",
+    "framesSha256": "ce562e211a5c9d5fc4f74f52e8e80336f8846dc83a39b82041fceff501a005ed"
+  },
+  "tools": {
+    "rsvg": "rsvg-convert version 2.52.5",
+    "magick": "Version: ImageMagick 6.9.11-60 Q16 x86_64 2021-01-25 https://imagemagick.org"
+  },
+  "files": {
+    "icon.png": "b6b5c0961a9af347305ba5c65e9272e7359b1f0730afac6b683742d2d37b7446",
+    "icon-adaptive-foreground.png": "a059c29658a51c90ec9590fecc2d03a57b7282bf8c1efa471829fbd2e9f02d1c",
+    "icon-monochrome.png": "1c9287fb32e4a39ac7dce8ed44bd0dc93a769771bac4c60c61520d03f40c3509",
+    "splash-core.png": "7a5aefc81c1b9e874c2139ff1708c8eabaa08f947d80f78bb01476f2f4887981",
+    "favicon.png": "9c6f480fbd093274ac213a67aa93db3f5765e3934743ee31891453896263c887",
+    "logo-lockup.png": "36ff5ad224c8bfcd42dbe43fcaed15c9649c4c3ea7fb0bf2e5a289872655e605",
+    "logo-lockup.svg": "2a9726e4a681f325a4fc19dc5ae07e8f190afeed64f9a5d82c714425d5a3d2af"
+  }
+}

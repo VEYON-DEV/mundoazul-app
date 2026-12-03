@@ -1,0 +1,7 @@
+{
+  "name": "smart-camera",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cámara que mira en el celular: pose del cuerpo o la cara y la luz (CameraX + ML Kit). Nada sale del celular salvo la foto que la persona decide tomar.",
+  "main": "index.ts"
+}

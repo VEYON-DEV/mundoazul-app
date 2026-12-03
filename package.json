@@ -1,0 +1,27 @@
+{
+  "name": "mundoazul",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.14.0",
+  "engines": {
+    "node": ">=22.22.0 <23",
+    "pnpm": ">=11.14.0 <12"
+  },
+  "scripts": {
+    "postinstall": "pnpm --filter @mundoazul/shared build",
+    "build": "tsc -b packages/shared apps/api",
+    "typecheck": "tsc -b packages/shared apps/api && pnpm --filter @mundoazul/mobile typecheck && pnpm --filter @mundoazul/ops typecheck",
+    "test": "vitest run",
+    "dev:db": "docker compose -f infra/compose/compose.dev.yaml up -d",
+    "dev:api": "pnpm --filter @mundoazul/api dev",
+    "dev:mobile": "pnpm --filter @mundoazul/mobile start",
+    "db:generate": "pnpm --filter @mundoazul/api db:generate",
+    "db:migrate": "pnpm --filter @mundoazul/api db:migrate",
+    "emulador": "bash scripts/emulador.sh"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "6.0.3",
+    "vitest": "4.1.10"
+  }
+}

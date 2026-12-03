@@ -1,0 +1,25 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'pe.veyon.mundoazul'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.smartcamera"
+  defaultConfig {
+    versionCode 1
+    versionName '0.1.0'
+  }
+}
+
+dependencies {
+  def camerax = "1.4.2"
+  implementation "androidx.camera:camera-camera2:$camerax"
+  implementation "androidx.camera:camera-lifecycle:$camerax"
+  implementation "androidx.camera:camera-view:$camerax"
+  // Modelos incluidos en la app (no necesitan internet): pose del cuerpo y cara.
+  implementation "com.google.mlkit:pose-detection:18.0.0-beta5"
+  implementation "com.google.mlkit:face-detection:16.1.7"
+}

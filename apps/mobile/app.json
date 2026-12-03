@@ -1,0 +1,96 @@
+{
+  "expo": {
+    "name": "MundoAzul",
+    "slug": "mundoazul",
+    "scheme": "mundoazul",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#DCEBFF",
+    "newArchEnabled": true,
+    "icon": "./assets/brand/icon.png",
+    "android": {
+      "package": "pe.veyon.mundoazul",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/icon-adaptive-foreground.png",
+        "monochromeImage": "./assets/brand/icon-monochrome.png",
+        "backgroundColor": "#0C1E4A"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "pe.veyon.mundoazul",
+      "supportsTablet": false
+    },
+    "web": {
+      "favicon": "./assets/brand/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0C1E4A",
+          "image": "./assets/brand/splash-core.png",
+          "imageWidth": 16
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MundoAzul usa tus fotos solo para armar tu personaje. No se guardan.",
+          "cameraPermission": "MundoAzul usa la cámara para armar tu personaje y para que le muestres cosas. Las fotos no se guardan.",
+          "microphonePermission": "MundoAzul usa el micrófono solo para escuchar lo que le pides con tu voz."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MundoAzul usa la cámara para armar tu personaje y para que le muestres cosas. Las fotos no se guardan.",
+          "microphonePermission": "MundoAzul usa el micrófono solo para escuchar lo que le pides con tu voz.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "MundoAzul usa el micrófono solo para escuchar lo que le pides con tu voz.",
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "MundoAzul usa el micrófono solo para escuchar lo que le pides con tu voz.",
+          "speechRecognitionPermission": "MundoAzul convierte tu voz en texto para que puedas manejar la app hablando.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.as"
+          ]
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/brand/notification-icon.png",
+          "color": "#1D4ED8"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "extraProguardRules": "# Room 2.2.5 omits this reflective constructor from its consumer rules.\n-keep class androidx.work.impl.WorkDatabase_Impl {\n    public <init>();\n}\n\n# GLView is not an ExpoView subclass covered by Expo's constructor keep rule.\n-keep class expo.modules.gl.GLView {\n    public <init>(android.content.Context, expo.modules.kotlin.AppContext);\n}\n\n# EXGLJniApi.cpp resolves this callback by its Java name and signature.\n-keepclassmembers class expo.modules.gl.GLContext {\n    public void flush();\n}\n\n# Local wake detection must never log recognized ambient words in release.\n-assumenosideeffects class expo.modules.speechrecognition.ExpoSpeechService {\n    private void log(java.lang.String);\n}"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<resources>
+  <string name="mundo_observation_label">Guía de MundoAzul</string>
+  <string name="mundo_observation_description">Solo mientras tu personaje te acompaña, y puedes apagarla: cuando le hablas, o al salir de MundoAzul para darte el primer paso, MundoAzul toma una imagen de la pantalla en ese momento, en cualquier app, para responderte y señalar dónde tocar. No es video continuo. No pulsa, no escribe ni envía nada. Los campos de contraseña quedan tapados. La imagen no se guarda en tu cuaderno ni en tu historial. Se apaga al bloquear el celular o al detener el acompañamiento.</string>
+</resources>

@@ -1,0 +1,39 @@
+# Extiende compose.prod.yaml en un VPS con Nginx ya instalado.
+services:
+  caddy:
+    profiles: [standalone]
+
+  api:
+    image: mundoazul-api:${MUNDOAZUL_RELEASE:?falta MUNDOAZUL_RELEASE}
+    ports:
+      - '127.0.0.1:18380:3100'
+    volumes:
+      - voz_cache:/app/.cache/voz
+      # Claves que no van en el entorno (la cuenta de servicio de Firebase), solo lectura.
+      - /opt/mundoazul/shared/private:/run/secrets/mundoazul:ro
+    read_only: true
+    tmpfs:
+      - /tmp:uid=1000,gid=1000,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 1g
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:3100/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  postgres:
+    mem_limit: 1g
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+
+volumes:
+  voz_cache:

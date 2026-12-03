@@ -1,0 +1,11 @@
+MundoAzul local wake recognition
+
+Vosk API 0.3.75 and vosk-model-small-es-0.42: Apache License 2.0.
+Copyright Alpha Cephei / AC Technologies LLC and contributors.
+Sources: https://github.com/alphacep/vosk-api and https://alphacephei.com/vosk/models
+The original model README is distributed inside mundo-wake-es-0.42.
+
+JNA 5.18.1: distributed under its Apache License 2.0 option.
+Copyright JNA development team and contributors.
+Source and notices: https://github.com/java-native-access/jna/tree/5.18.1
+Original dependency notices remain applicable.

@@ -1,0 +1,23 @@
+{
+  "what": "Renderer de la animación del logo aprobado (planeta, anillo y cohete; 8 s, 24 fps, 192 fotogramas). Copia byte a byte: no editar a mano.",
+  "approved": "2026-10-23",
+  "source": ".dev-logs/voice-brand-lab/motion/src (laboratorio local, fuera de Git; informe en .dev-logs/voice-brand-lab/motion/report.md)",
+  "files": {
+    "math.js": "b95113f6d2baf3823b22bc27c8adcee3e0b3f7f765d2d588236f8781f6ed1c41",
+    "timeline.js": "2072ae10624d6f6858ee785243672526d7ab758531c4f598658874ec1f3b5d12",
+    "planet.js": "d8ba97f511ae1b71727691303b20f29d449d663ff3e6bbc1b68ea5e0366685b6",
+    "flight.js": "9f5dd52142c9b1e6d45d5c9df5a019e846d6ae878fdf9d3b251c33fba5898034",
+    "draw.js": "47f39dc4e2e63df4112e5680bd7b0be379cb4e506293412991262580f1dcc3ce",
+    "scene.js": "2cccabf2331f594e88a61bd159af514be30eb8da0f4d96f1f8bdfc018c47d28c",
+    "assets/wordmark.js": "fe80b36d1e12b69977981982c51d1806203c702fbc04d6cdb3ff919ae7a48da2"
+  },
+  "frames": {
+    "count": 192,
+    "sha256OfAllRenderFrameSvg": "ce562e211a5c9d5fc4f74f52e8e80336f8846dc83a39b82041fceff501a005ed"
+  },
+  "approvedRender": {
+    "video": "mundo-azul-planeta.mp4",
+    "videoSha256": "6d0c9afbd4f8bd7a24818b0738b210def051eade3700b776d801abae561e20c5",
+    "posterSha256": "80e8750500449cada0445d9f0695d61281536b8c2d5aee7ae6dab86f1517dd2a"
+  }
+}

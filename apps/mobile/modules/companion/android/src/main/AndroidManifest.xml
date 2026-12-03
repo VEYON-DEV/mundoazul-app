@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <!-- abrir_app: the apps a launcher shows and Play Store, by intent; never QUERY_ALL_PACKAGES. -->
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+    <package android:name="com.android.vending" />
+  </queries>
+  <application>
+    <activity android:name=".CompanionAssistActivity" android:exported="true" android:excludeFromRecents="true"
+      android:theme="@android:style/Theme.NoDisplay" android:label="MundoAzul">
+      <intent-filter><action android:name="android.intent.action.ASSIST" /><category android:name="android.intent.category.DEFAULT" /></intent-filter>
+    </activity>
+    <service android:name=".CompanionObservationService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+      android:exported="true" android:label="@string/mundo_observation_label">
+      <intent-filter><action android:name="android.accessibilityservice.AccessibilityService" /></intent-filter>
+      <meta-data android:name="android.accessibilityservice" android:resource="@xml/mundo_observation_service" />
+    </service>
+    <service android:name=".CompanionService" android:exported="false"
+      android:stopWithTask="true" android:foregroundServiceType="microphone|mediaPlayback" />
+  </application>
+</manifest>

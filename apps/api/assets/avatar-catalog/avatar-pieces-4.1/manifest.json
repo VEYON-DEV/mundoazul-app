@@ -1,0 +1,961 @@
+{
+  "catalogVersion": "avatar-pieces-4.1",
+  "rendererVersion": "person-v4-1",
+  "framingVersion": "avatar-sample-v2",
+  "baseConfig": {
+    "v": 4,
+    "skin": "#E8B48F",
+    "faceShape": "redonda",
+    "faceWidth": 0,
+    "faceLength": 0,
+    "wrinkles": 1,
+    "eyeBags": "no",
+    "cheeks": "rubor",
+    "mark": "ninguno",
+    "earSize": 0,
+    "eyes": "sonrientes",
+    "eyeColor": "#4A2C1A",
+    "eyeSize": 0,
+    "eyeSpacing": 0,
+    "eyeHeight": 0,
+    "lashes": "no",
+    "brows": "arqueadas",
+    "browThickness": 0,
+    "browColor": "#A9ACB2",
+    "glasses": "finos",
+    "glassesColor": "#7A4E2D",
+    "nose": "recta",
+    "noseSize": 0,
+    "noseWidth": 0,
+    "mouth": "sonrisa",
+    "mouthWidth": 0,
+    "lips": 0,
+    "lipstick": "no",
+    "hairStyle": "rizado",
+    "hairColor": "#DADDE2",
+    "hairGray": 0,
+    "facialHair": "ninguno",
+    "beardColor": "#DADDE2",
+    "build": 0,
+    "height": 0,
+    "belly": 0,
+    "top": "cardigan",
+    "pattern": "liso",
+    "topColor": "#3B6FD8",
+    "topColor2": "#F1E6CF",
+    "bottom": "pantalon",
+    "bottomColor": "#2B3A55",
+    "shoes": "mocasines",
+    "shoesColor": "#7A5136",
+    "hat": "ninguno",
+    "neck": "ninguno",
+    "ears": "perla",
+    "wrist": "reloj",
+    "hand": "ninguno",
+    "accentColor": "#C23A6B",
+    "hatColor": "#C23A6B",
+    "hatColor2": "#F1E6CF",
+    "neckColor": "#C23A6B",
+    "earsColor": "#FAFAF7",
+    "wristColor": "#D4AF37",
+    "handColor": "#C23A6B",
+    "hairTieColor": "#C23A6B",
+    "topTrimColor": "#C23A6B",
+    "bottomTrimColor": "#C23A6B",
+    "bottomColor2": "#F1E6CF"
+  },
+  "sheets": [
+    {
+      "id": "faceShape-1",
+      "field": "faceShape",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "CA-01",
+          "id": "redonda",
+          "field": "faceShape"
+        },
+        {
+          "alias": "CA-02",
+          "id": "cuadrada",
+          "field": "faceShape"
+        },
+        {
+          "alias": "CA-03",
+          "id": "ovalada",
+          "field": "faceShape"
+        },
+        {
+          "alias": "CA-04",
+          "id": "corazon",
+          "field": "faceShape"
+        }
+      ],
+      "file": "faceshape-1.jpg",
+      "sha256": "643052dba01be78f471dd3e344e12c072c80bbd1f3260c5cbb6d08154c562d49",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "eyes-1",
+      "field": "eyes",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "OJ-01",
+          "id": "normales",
+          "field": "eyes"
+        },
+        {
+          "alias": "OJ-02",
+          "id": "redondos",
+          "field": "eyes"
+        },
+        {
+          "alias": "OJ-03",
+          "id": "almendrados",
+          "field": "eyes"
+        },
+        {
+          "alias": "OJ-04",
+          "id": "sonrientes",
+          "field": "eyes"
+        },
+        {
+          "alias": "OJ-05",
+          "id": "serenos",
+          "field": "eyes"
+        },
+        {
+          "alias": "OJ-06",
+          "id": "caidos",
+          "field": "eyes"
+        }
+      ],
+      "file": "eyes-1.jpg",
+      "sha256": "627a2abe242e89d09f4aa5a9b65df6c321336a5f18b9f5196e099b81d4a9cbab",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "brows-1",
+      "field": "brows",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "CE-01",
+          "id": "rectas",
+          "field": "brows"
+        },
+        {
+          "alias": "CE-02",
+          "id": "arqueadas",
+          "field": "brows"
+        },
+        {
+          "alias": "CE-03",
+          "id": "caidas",
+          "field": "brows"
+        },
+        {
+          "alias": "CE-04",
+          "id": "anguladas",
+          "field": "brows"
+        }
+      ],
+      "file": "brows-1.jpg",
+      "sha256": "63bd34f99699815c75bbe7ffb3d842e3f25d75bfbb996349743f995348cfbe64",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "nose-1",
+      "field": "nose",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "NA-01",
+          "id": "recta",
+          "field": "nose"
+        },
+        {
+          "alias": "NA-02",
+          "id": "respingada",
+          "field": "nose"
+        },
+        {
+          "alias": "NA-03",
+          "id": "aguilena",
+          "field": "nose"
+        },
+        {
+          "alias": "NA-04",
+          "id": "redonda",
+          "field": "nose"
+        }
+      ],
+      "file": "nose-1.jpg",
+      "sha256": "9090f468dccd20ff622d8ce38e06684279b1ed4eb5a0c895f2dace647d54b94d",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "mouth-1",
+      "field": "mouth",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "BO-01",
+          "id": "sonrisa",
+          "field": "mouth"
+        },
+        {
+          "alias": "BO-02",
+          "id": "amplia",
+          "field": "mouth"
+        },
+        {
+          "alias": "BO-03",
+          "id": "tranquila",
+          "field": "mouth"
+        },
+        {
+          "alias": "BO-04",
+          "id": "risa",
+          "field": "mouth"
+        }
+      ],
+      "file": "mouth-1.jpg",
+      "sha256": "baf5b68d92bf5d3d18b6cff186f00d706da7794cb250f031b7984bf5bb0c2d21",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "lipstick-1",
+      "field": "lipstick",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "LA-01",
+          "id": "no",
+          "field": "lipstick"
+        },
+        {
+          "alias": "LA-02",
+          "id": "rosado",
+          "field": "lipstick"
+        },
+        {
+          "alias": "LA-03",
+          "id": "rojo",
+          "field": "lipstick"
+        },
+        {
+          "alias": "LA-04",
+          "id": "coral",
+          "field": "lipstick"
+        },
+        {
+          "alias": "LA-05",
+          "id": "vino",
+          "field": "lipstick"
+        }
+      ],
+      "file": "lipstick-1.jpg",
+      "sha256": "aaa0b6498f1ee0cdf2d533097df962ecd4c938d3b334419aec3425b06ade7f85",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "mark-1",
+      "field": "mark",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "MR-01",
+          "id": "ninguno",
+          "field": "mark"
+        },
+        {
+          "alias": "MR-02",
+          "id": "lunar",
+          "field": "mark"
+        },
+        {
+          "alias": "MR-03",
+          "id": "pecas",
+          "field": "mark"
+        }
+      ],
+      "file": "mark-1.jpg",
+      "sha256": "0477076be0df5950b385b821ba7a21fba228e33d93b080b57928de2f64e90bf2",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "hairStyle-1",
+      "field": "hairStyle",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "PE-01",
+          "id": "corto",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-02",
+          "id": "raya-lado",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-03",
+          "id": "peinado-atras",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-04",
+          "id": "tupe",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-05",
+          "id": "flequillo",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-06",
+          "id": "ondulado",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-07",
+          "id": "rizado",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-08",
+          "id": "permanente",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-09",
+          "id": "afro",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-10",
+          "id": "media-melena",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-11",
+          "id": "melena",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-12",
+          "id": "melena-larga",
+          "field": "hairStyle"
+        }
+      ],
+      "file": "hairstyle-1.jpg",
+      "sha256": "c4837a13de4a94ecc5c8a8c985de0a786edfb0efd564c57a7d49f16be5b5d7b4",
+      "width": 1536,
+      "height": 1286
+    },
+    {
+      "id": "hairStyle-2",
+      "field": "hairStyle",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "PE-13",
+          "id": "mono",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-14",
+          "id": "recogido",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-15",
+          "id": "cola",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-16",
+          "id": "trenza",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-17",
+          "id": "entradas",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-18",
+          "id": "calvicie",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-19",
+          "id": "rapado",
+          "field": "hairStyle"
+        },
+        {
+          "alias": "PE-20",
+          "id": "calvo",
+          "field": "hairStyle"
+        }
+      ],
+      "file": "hairstyle-2.jpg",
+      "sha256": "495078bb78ba16ebe8d28c57c448f2abebdba14b68dc2dcda8019f9efd81e0c6",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "facialHair-1",
+      "field": "facialHair",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "BA-01",
+          "id": "ninguno",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-02",
+          "id": "sombra",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-03",
+          "id": "bigote",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-04",
+          "id": "bigote-grueso",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-05",
+          "id": "chivo",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-06",
+          "id": "candado",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-07",
+          "id": "patillas",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-08",
+          "id": "barba-corta",
+          "field": "facialHair"
+        },
+        {
+          "alias": "BA-09",
+          "id": "barba-completa",
+          "field": "facialHair"
+        }
+      ],
+      "file": "facialhair-1.jpg",
+      "sha256": "57db8837c631093ff0c78ae25f2314500ddd8a77842b9bc2763618518d523882",
+      "width": 1536,
+      "height": 1286
+    },
+    {
+      "id": "glasses-1",
+      "field": "glasses",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "LE-01",
+          "id": "ninguno",
+          "field": "glasses"
+        },
+        {
+          "alias": "LE-02",
+          "id": "finos",
+          "field": "glasses"
+        },
+        {
+          "alias": "LE-03",
+          "id": "gruesos",
+          "field": "glasses"
+        },
+        {
+          "alias": "LE-04",
+          "id": "redondos",
+          "field": "glasses"
+        },
+        {
+          "alias": "LE-05",
+          "id": "lectura",
+          "field": "glasses"
+        },
+        {
+          "alias": "LE-06",
+          "id": "sol",
+          "field": "glasses"
+        }
+      ],
+      "file": "glasses-1.jpg",
+      "sha256": "aec9937d90d5456dd1cad58490feceaa21ed2c0f1b22e0a83f297e3b9bd20fef",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "top-1",
+      "field": "top",
+      "view": "upper",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "RA-01",
+          "id": "camiseta",
+          "field": "top"
+        },
+        {
+          "alias": "RA-02",
+          "id": "polo",
+          "field": "top"
+        },
+        {
+          "alias": "RA-03",
+          "id": "camisa",
+          "field": "top"
+        },
+        {
+          "alias": "RA-04",
+          "id": "guayabera",
+          "field": "top"
+        },
+        {
+          "alias": "RA-05",
+          "id": "blusa",
+          "field": "top"
+        },
+        {
+          "alias": "RA-06",
+          "id": "chompa",
+          "field": "top"
+        },
+        {
+          "alias": "RA-07",
+          "id": "chompa-v",
+          "field": "top"
+        },
+        {
+          "alias": "RA-08",
+          "id": "cardigan",
+          "field": "top"
+        },
+        {
+          "alias": "RA-09",
+          "id": "casaca",
+          "field": "top"
+        },
+        {
+          "alias": "RA-10",
+          "id": "chaqueta",
+          "field": "top"
+        },
+        {
+          "alias": "RA-11",
+          "id": "saco",
+          "field": "top"
+        },
+        {
+          "alias": "RA-12",
+          "id": "chaleco",
+          "field": "top"
+        }
+      ],
+      "file": "top-1.jpg",
+      "sha256": "555725c5f1164fe6e8a612092235f0bb04b00b33971224fd9fdfa159c95306ed",
+      "width": 1536,
+      "height": 1286
+    },
+    {
+      "id": "top-2",
+      "field": "top",
+      "view": "upper",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "RA-13",
+          "id": "poncho",
+          "field": "top"
+        },
+        {
+          "alias": "RA-14",
+          "id": "vestido",
+          "field": "top"
+        },
+        {
+          "alias": "RA-15",
+          "id": "mandil",
+          "field": "top"
+        },
+        {
+          "alias": "RA-16",
+          "id": "buzo",
+          "field": "top"
+        }
+      ],
+      "file": "top-2.jpg",
+      "sha256": "67ad5ead6c1f0b3ad6bcedf92507df201e85f5cbe0822bca5df208216b725c88",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "pattern-1",
+      "field": "pattern",
+      "view": "upper",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "ES-01",
+          "id": "liso",
+          "field": "pattern"
+        },
+        {
+          "alias": "ES-02",
+          "id": "rayas",
+          "field": "pattern"
+        },
+        {
+          "alias": "ES-03",
+          "id": "cuadros",
+          "field": "pattern"
+        },
+        {
+          "alias": "ES-04",
+          "id": "flores",
+          "field": "pattern"
+        },
+        {
+          "alias": "ES-05",
+          "id": "puntos",
+          "field": "pattern"
+        },
+        {
+          "alias": "ES-06",
+          "id": "andino",
+          "field": "pattern"
+        }
+      ],
+      "file": "pattern-1.jpg",
+      "sha256": "e8895d0319dbff4f7d2eeec286d978423151dc358457e5f29ef87d05207522d2",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "bottom-1",
+      "field": "bottom",
+      "view": "lower",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "RB-01",
+          "id": "pantalon",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-02",
+          "id": "jean",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-03",
+          "id": "buzo",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-04",
+          "id": "bermuda",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-05",
+          "id": "falda",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-06",
+          "id": "falda-larga",
+          "field": "bottom"
+        },
+        {
+          "alias": "RB-07",
+          "id": "pollera",
+          "field": "bottom"
+        }
+      ],
+      "file": "bottom-1.jpg",
+      "sha256": "df0d1c8401da4a2526bd5ac30bc976463d8362bbe7fc2eaa805af96c76f7ecd9",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "shoes-1",
+      "field": "shoes",
+      "view": "feet",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "ZA-01",
+          "id": "zapatos",
+          "field": "shoes"
+        },
+        {
+          "alias": "ZA-02",
+          "id": "mocasines",
+          "field": "shoes"
+        },
+        {
+          "alias": "ZA-03",
+          "id": "zapatillas",
+          "field": "shoes"
+        },
+        {
+          "alias": "ZA-04",
+          "id": "sandalias",
+          "field": "shoes"
+        },
+        {
+          "alias": "ZA-05",
+          "id": "botas",
+          "field": "shoes"
+        },
+        {
+          "alias": "ZA-06",
+          "id": "pantuflas",
+          "field": "shoes"
+        }
+      ],
+      "file": "shoes-1.jpg",
+      "sha256": "8795e8c75e2adef28cc0685406dd8988e46d1016389313078144b244f2bd7d9f",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "hat-1",
+      "field": "hat",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "SO-01",
+          "id": "ninguno",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-02",
+          "id": "sombrero-paja",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-03",
+          "id": "sombrero-andino",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-04",
+          "id": "sombrero-ala",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-05",
+          "id": "gorra",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-06",
+          "id": "boina",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-07",
+          "id": "chullo",
+          "field": "hat"
+        },
+        {
+          "alias": "SO-08",
+          "id": "panuelo-cabeza",
+          "field": "hat"
+        }
+      ],
+      "file": "hat-1.jpg",
+      "sha256": "a12aceda5319908e2fa8c01b8343256750a1f1e87c683396e937e50db97e7a39",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "neck-1",
+      "field": "neck",
+      "view": "busto",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "CU-01",
+          "id": "ninguno",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-02",
+          "id": "bufanda",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-03",
+          "id": "chal",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-04",
+          "id": "perlas",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-05",
+          "id": "collar",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-06",
+          "id": "corbata",
+          "field": "neck"
+        },
+        {
+          "alias": "CU-07",
+          "id": "panuelo",
+          "field": "neck"
+        }
+      ],
+      "file": "neck-1.jpg",
+      "sha256": "4213a20e61a2b19dea0af29ffc77586f96133e3d226c41d2d0cd71b399ef3703",
+      "width": 1536,
+      "height": 860
+    },
+    {
+      "id": "ears-1",
+      "field": "ears",
+      "view": "detalle",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "AE-01",
+          "id": "ninguno",
+          "field": "ears"
+        },
+        {
+          "alias": "AE-02",
+          "id": "perla",
+          "field": "ears"
+        },
+        {
+          "alias": "AE-03",
+          "id": "oro",
+          "field": "ears"
+        },
+        {
+          "alias": "AE-04",
+          "id": "argollas",
+          "field": "ears"
+        }
+      ],
+      "file": "ears-1.jpg",
+      "sha256": "b15e597a7566645516c8c13d2f5c707d8c745aad0efdb0968b0c456cc7afd0ba",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "wrist-1",
+      "field": "wrist",
+      "view": "detalle",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "MU-01",
+          "id": "ninguno",
+          "field": "wrist"
+        },
+        {
+          "alias": "MU-02",
+          "id": "reloj",
+          "field": "wrist"
+        },
+        {
+          "alias": "MU-03",
+          "id": "pulsera",
+          "field": "wrist"
+        },
+        {
+          "alias": "MU-04",
+          "id": "ambos",
+          "field": "wrist"
+        }
+      ],
+      "file": "wrist-1.jpg",
+      "sha256": "50424b606e835b5dd85aaca87a53c1438c6aca12f58c22c0b042a6e3c719b211",
+      "width": 1536,
+      "height": 434
+    },
+    {
+      "id": "hand-1",
+      "field": "hand",
+      "view": "detalle",
+      "cols": 4,
+      "cells": [
+        {
+          "alias": "MA-01",
+          "id": "ninguno",
+          "field": "hand"
+        },
+        {
+          "alias": "MA-02",
+          "id": "baston",
+          "field": "hand"
+        },
+        {
+          "alias": "MA-03",
+          "id": "bolso",
+          "field": "hand"
+        },
+        {
+          "alias": "MA-04",
+          "id": "canasta",
+          "field": "hand"
+        },
+        {
+          "alias": "MA-05",
+          "id": "libro",
+          "field": "hand"
+        }
+      ],
+      "file": "hand-1.jpg",
+      "sha256": "dddb3500d969828b64d4d00469abf3d14077bae0d13b25681780a1aa9a7e1336",
+      "width": 1536,
+      "height": 860
+    }
+  ]
+}

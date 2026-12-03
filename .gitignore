@@ -1,0 +1,58 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+coverage/
+
+# Expo
+apps/mobile/.expo/
+apps/mobile/android/
+apps/mobile/ios/
+apps/mobile/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+.DS_Store
+
+# Registros de los scripts de desarrollo
+.dev-logs/
+
+# Caché de audios de la voz
+apps/api/.cache/
+
+# Compilados de los módulos nativos propios
+apps/mobile/modules/*/android/build/
+apps/mobile/modules/*/android/.gradle/
+
+vm_credentials.md
+
+# Cachés y binarios locales (conservar fuentes de módulos Android propios).
+__pycache__/
+*.py[cod]
+*.apk
+*.aab
+*.keystore
+*.pem
+.gradle/
+# Public model weights are reproduced from the pinned archive by scripts/prepare-wake-model.py.
+apps/mobile/modules/companion/android/src/main/assets/mundo-wake-es-0.42/
+.kotlin/
+.idea/
+
+# Evidencia visual y bundles de desarrollo; los SVG fuente de Ops sí se versionan.
+output/*
+!output/icons-2026-10-28/
+output/icons-2026-10-28/*
+!output/icons-2026-10-28/svg/
+output/icons-2026-10-28/svg/*
+!output/icons-2026-10-28/svg/standalone/
+!output/icons-2026-10-28/svg/svg-manifest.json
+# Firebase (avisos): configuración del proyecto, se baja al compilar; nunca la cuenta de servicio.
+apps/mobile/google-services.json
+*firebase-adminsdk*.json
+*fcm-service-account*.json
