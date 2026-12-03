@@ -47,8 +47,8 @@ pnpm typecheck
 pnpm test --exclude apps/api/test/rls.test.ts   # pruebas locales sin base ni proveedores
 ```
 
-Licencia
+## Licencia
 Licencia Propietaria Cerrada - Distribución Freemium
 
-Contacto
+## Contacto
 Proyecto desarrollado para INNOVACARE- INNOVACIÓN Y CIENCIA AL CUIDADO Y RESPALDO DE LA SOCIEDAD - INNOVARE
