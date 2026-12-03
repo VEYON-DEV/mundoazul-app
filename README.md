@@ -46,3 +46,9 @@ pnpm dev:mobile                 # Expo: abre en Android, iOS o web (tecla w)
 pnpm typecheck
 pnpm test --exclude apps/api/test/rls.test.ts   # pruebas locales sin base ni proveedores
 ```
+
+Licencia
+Licencia Propietaria Cerrada - Distribución Freemium
+
+Contacto
+Proyecto desarrollado para INNOVACARE- INNOVACIÓN Y CIENCIA AL CUIDADO Y RESPALDO DE LA SOCIEDAD - INNOVARE
