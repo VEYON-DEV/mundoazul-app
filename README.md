@@ -46,16 +46,16 @@ pnpm install
 3. Configurar variables de entorno:
 
 ```bash
-cp .env.example .env            # cambia BETTER_AUTH_SECRET por `openssl rand -base64 32`
+cp .env.example .env    # cambia BETTER_AUTH_SECRET: openssl rand -base64 32
 ```
 
 4. Levantar la base de datos, el servidor y la app:
 
 ```bash
-pnpm dev:db                     # PostgreSQL en localhost:5442
+pnpm dev:db             # PostgreSQL en localhost:5442
 pnpm db:migrate
-pnpm dev:api                    # http://localhost:3100/api
-pnpm dev:mobile                 # Expo: abre en Android, iOS o web (tecla w)
+pnpm dev:api            # http://localhost:3100/api
+pnpm dev:mobile         # Expo: Android, iOS o web (tecla w)
 ```
 
 ## Uso
@@ -68,16 +68,16 @@ explica con voz. Al terminar, celebra, suma Energía Azul y la isla crece.
 
 ```
 ├── apps/
-│   ├── mobile/          # Aplicación móvil (Expo 58, React Native 0.88; mundo 3D con Three.js)
-│   │   └── modules/     # Módulos nativos de Android en Kotlin (cámara, acompañante, voz, caminata)
-│   ├── api/             # Servidor (NestJS 11 sobre Fastify 5, Better Auth, Drizzle ORM)
+│   ├── mobile/          # Aplicación móvil (Expo, React Native y Three.js)
+│   │   └── modules/     # Módulos nativos de Android en Kotlin
+│   ├── api/             # Servidor (NestJS, Fastify, Better Auth y Drizzle)
 │   └── ops/             # Consola web de operación (React y Vite)
 ├── packages/
-│   └── shared/          # Reglas y catálogos compartidos por la app y el servidor
+│   └── shared/          # Reglas y catálogos de la app y el servidor
 ├── infra/
 │   ├── compose/         # Docker Compose para desarrollo y producción
 │   ├── nginx/           # Configuración del servidor web
-│   └── postgres/        # Script inicial de la base de datos (pgvector)
+│   └── postgres/        # Script inicial de la base de datos
 ├── scripts/             # Herramientas de desarrollo
 ├── tools/               # Hojas del personaje
 └── README.md            # Este archivo
@@ -133,7 +133,7 @@ Autonomía llegará pronto.
 
 ```bash
 pnpm typecheck
-pnpm test --exclude apps/api/test/rls.test.ts   # pruebas locales sin base ni proveedores
+pnpm test --exclude apps/api/test/rls.test.ts  # sin base ni proveedores
 ```
 
 ## Contribuir
