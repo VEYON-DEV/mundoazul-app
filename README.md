@@ -51,4 +51,4 @@ pnpm test --exclude apps/api/test/rls.test.ts   # pruebas locales sin base ni pr
 Licencia Propietaria Cerrada - Distribución Freemium
 
 ## Contacto
-Proyecto desarrollado para INNOVACARE- INNOVACIÓN Y CIENCIA AL CUIDADO Y RESPALDO DE LA SOCIEDAD - INNOVARE
+Proyecto desarrollado para INNOVACARE- INNOVACIÓN Y CIENCIA AL CUIDADO Y RESPALDO DE LA SOCIEDAD
